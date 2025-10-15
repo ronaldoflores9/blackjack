@@ -1,0 +1,8 @@
+CompileFlags:
+  Add:
+    - -I/opt/homebrew/Cellar/sfml/3.0.2/include
+    - -I/opt/homebrew/opt/freetype/include/freetype2
+    - -I/opt/homebrew/opt/libpng/include/libpng16
+    - -std=c++17
+  Remove:
+    - -W*
